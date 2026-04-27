@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  @apply font-sans bg-[#FFFBEB] text-slate-800;
+}
+
+.neo-shadow {
+  box-shadow: 0 8px 0 rgb(49 46 129 / 10%);
+}
+
+.neo-button {
+  @apply transform transition-all active:translate-y-1 active:shadow-none;
+}
